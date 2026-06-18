@@ -1,0 +1,17 @@
+# Ignore the local build and release directories
+build/
+release/
+bin/
+
+# Ignore compiled executables and libraries
+*.o
+*.a
+*.so
+*.out
+Weather++
+
+# Ignore hidden system files
+.DS_Store
+.vscode/
+.idea/
+.cache/

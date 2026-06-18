@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/alex/Code/CPP_Projects/Weather",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/Weather++.dir/main.cpp.o -c /home/alex/Code/CPP_Projects/Weather/main.cpp",
+  "file": "/home/alex/Code/CPP_Projects/Weather/main.cpp",
+  "output": "CMakeFiles/Weather++.dir/main.cpp.o"
+},
+{
+  "directory": "/home/alex/Code/CPP_Projects/Weather",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/Weather++.dir/location.cpp.o -c /home/alex/Code/CPP_Projects/Weather/location.cpp",
+  "file": "/home/alex/Code/CPP_Projects/Weather/location.cpp",
+  "output": "CMakeFiles/Weather++.dir/location.cpp.o"
+},
+{
+  "directory": "/home/alex/Code/CPP_Projects/Weather",
+  "command": "/usr/bin/c++   -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/Weather++.dir/weather.cpp.o -c /home/alex/Code/CPP_Projects/Weather/weather.cpp",
+  "file": "/home/alex/Code/CPP_Projects/Weather/weather.cpp",
+  "output": "CMakeFiles/Weather++.dir/weather.cpp.o"
+}
+]
